@@ -1,0 +1,18 @@
+services:
+  pgmei-solver:
+    build: .
+    container_name: pgmei-solver
+    # Deixa o container rodando para aceitar o "docker exec"
+    command: tail -f /dev/null
+    env_file:
+      - .env
+    volumes:
+      - ./:/app
+      # Protege a pasta node_modules gerada dentro do container para não ser apagada pelo volume acima
+      - /app/node_modules
+      # Monta um volume externo para persistir o perfil do Chrome e evitar 
+      # suspeitas de bot em toda execução
+      - chrome_profile:/home/chrome/profile
+
+volumes:
+  chrome_profile:

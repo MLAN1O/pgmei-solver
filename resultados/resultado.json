@@ -1,0 +1,10 @@
+{
+  "sucesso": false,
+  "motivo": "DAS_JA_PAGA",
+  "cnpj": "xxxxxxxxxxxxx",
+  "mes_referencia": "202603",
+  "periodo_apuracao": "03/2026",
+  "mensagem": "×Já existe pagamento para o PA: 03/2026. Não será gerado DAS para este PA.",
+  "screenshot": "/app/resultados/DAS_ja_paga_202603.png",
+  "data_consulta": "2026-04-23T13:52:52.163Z"
+}

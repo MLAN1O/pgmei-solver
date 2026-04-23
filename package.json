@@ -1,0 +1,13 @@
+{
+  "name": "pgmei-solver",
+  "version": "1.0.0",
+  "description": "Automação para verificação e geração de DAS MEI via Simples Nacional",
+  "main": "pgmei.js",
+  "scripts": {
+    "start": "xvfb-run --auto-servernum node pgmei.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "puppeteer-real-browser": "^1.3.0"
+  }
+}
